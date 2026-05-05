@@ -1,0 +1,302 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.example.com/ontologies/research#"
+     xml:base="http://www.example.com/ontologies/research"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#">
+    <owl:Ontology rdf:about="http://www.example.com/ontologies/research"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.com/ontologies/research#affiliatedWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.com/ontologies/research#affiliatedWith">
+        <rdfs:domain rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+        <rdfs:range rdf:resource="http://www.example.com/ontologies/research#Institution"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#coversTopic -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.com/ontologies/research#coversTopic">
+        <rdfs:domain rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+        <rdfs:range rdf:resource="http://www.example.com/ontologies/research#Topic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#worksAt -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.com/ontologies/research#worksAt">
+        <rdfs:domain rdf:resource="http://www.example.com/ontologies/research#Author"/>
+        <rdfs:range rdf:resource="http://www.example.com/ontologies/research#Institution"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#writtenBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.com/ontologies/research#writtenBy">
+        <rdfs:domain rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+        <rdfs:range rdf:resource="http://www.example.com/ontologies/research#Author"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Author -->
+
+    <owl:Class rdf:about="http://www.example.com/ontologies/research#Author"/>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Institution -->
+
+    <owl:Class rdf:about="http://www.example.com/ontologies/research#Institution"/>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Paper -->
+
+    <owl:Class rdf:about="http://www.example.com/ontologies/research#Paper"/>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Topic -->
+
+    <owl:Class rdf:about="http://www.example.com/ontologies/research#Topic"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.com/ontologies/research#AI -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#AI">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Topic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#AI_in_Medicine -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#AI_in_Medicine">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+        <affiliatedWith rdf:resource="http://www.example.com/ontologies/research#Alex_Uni"/>
+        <coversTopic rdf:resource="http://www.example.com/ontologies/research#AI"/>
+        <writtenBy rdf:resource="http://www.example.com/ontologies/research#Sarah"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Ahmed -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Ahmed">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Author"/>
+        <worksAt rdf:resource="http://www.example.com/ontologies/research#Cairo_Uni"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Alex_Uni -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Alex_Uni">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Institution"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Cairo_Uni -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Cairo_Uni">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Institution"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#EELU -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#EELU">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Institution"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Eyad -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Eyad">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Author"/>
+        <worksAt rdf:resource="http://www.example.com/ontologies/research#EELU"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Khaled -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Khaled">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Author"/>
+        <worksAt rdf:resource="http://www.example.com/ontologies/research#MIT"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#MIT -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#MIT">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Institution"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Machine_Learning -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Machine_Learning">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Topic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Quantum_Computing_Paper -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Quantum_Computing_Paper">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+        <affiliatedWith rdf:resource="http://www.example.com/ontologies/research#MIT"/>
+        <writtenBy rdf:resource="http://www.example.com/ontologies/research#Khaled"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Sarah -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Sarah">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Author"/>
+        <worksAt rdf:resource="http://www.example.com/ontologies/research#Alex_Uni"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.com/ontologies/research#Semantic_Web_Paper -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.com/ontologies/research#Semantic_Web_Paper">
+        <rdf:type rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+        <affiliatedWith rdf:resource="http://www.example.com/ontologies/research#Cairo_Uni"/>
+        <writtenBy rdf:resource="http://www.example.com/ontologies/research#Ahmed"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="urn:swrl:var#p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#a">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#i">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.example.com/ontologies/research#Paper"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.example.com/ontologies/research#writtenBy"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#p"/>
+                                <swrl:argument2 rdf:resource="urn:swrl:var#a"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.example.com/ontologies/research#worksAt"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl:var#a"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl:var#i"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.example.com/ontologies/research#affiliatedWith"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#p"/>
+                        <swrl:argument2 rdf:resource="urn:swrl:var#i"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
